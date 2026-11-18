@@ -26,3 +26,11 @@ open index.html
 | `M` | 소리 켜기/끄기 |
 
 마우스와 터치 모두 지원합니다. 효과음은 Web Audio로 실시간 합성합니다.
+
+---
+
+## 제작자
+
+**sungomi** · [github.com/sungomi](https://github.com/sungomi)
+
+라이선스: [MIT License](LICENSE)
